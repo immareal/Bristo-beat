@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<style type="text/tailwindcss">
+@theme static {
+  --color-bg: #fef8e6;
+  --color-surface: #ffffff;
+  --color-surface-muted: #fef1cd;
+  --color-text: #1b1c1b;
+  --color-text-muted: #464746;
+  --color-border: #848483;
+  --color-border-subtle: #fce39c;
+  --color-primary: #7c5c03;
+  --color-primary-hover: #634a03;
+  --color-on-primary: #ffffff;
+  --color-link: #7c5c03;
+  --color-danger: #d51411;
+  --color-on-danger: #ffffff;
+  --color-success: #006633;
+  --color-focus: #7c5c03;
+  --font-sans: "GraphikTH", system-ui, "Thonburi", "Leelawadee UI", "Tahoma", sans-serif;
+  --font-heading: "GraphikTH", system-ui, "Thonburi", "Leelawadee UI", "Tahoma", sans-serif;
+  --radius-control: 6px;
+  --radius-card: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #191201;
+    --color-surface: #322501;
+    --color-surface-muted: #4b3702;
+    --color-text: #ffffff;
+    --color-text-muted: #c7c7c5;
+    --color-border: #848483;
+    --color-border-subtle: #634a03;
+    --color-primary: #fbcd51;
+    --color-primary-hover: #fbd46a;
+    --color-on-primary: #191201;
+    --color-link: #fbd46a;
+    --color-danger: #f58b89;
+    --color-on-danger: #1b1c1b;
+    --color-success: #00cc66;
+    --color-focus: #fbd46a;
+  }
+}
+</style>
+<style>
+@font-face{font-family:"GraphikTH";font-style:normal;font-weight:400;font-display:swap;src:url("/_kub/fonts/graphikth-400-8bc5534675cabfe6.woff2") format("woff2")}
+@font-face{font-family:"GraphikTH";font-style:normal;font-weight:500;font-display:swap;src:url("/_kub/fonts/graphikth-500-a69738694d7db680.woff2") format("woff2")}
+@font-face{font-family:"GraphikTH";font-style:normal;font-weight:600;font-display:swap;src:url("/_kub/fonts/graphikth-600-3031050e0825b862.woff2") format("woff2")}
+@font-face{font-family:"GraphikTH";font-style:normal;font-weight:700;font-display:swap;src:url("/_kub/fonts/graphikth-700-752c48c2ea138b50.woff2") format("woff2")}
+*{box-sizing:border-box}canvas{display:block}.lane-key{touch-action:none;user-select:none;-webkit-user-select:none}
+</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bistro Beat — Indie rhythm gigs</title>
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.5/dist/index.global.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@1.72.0/dist/umd/lucide.min.js"></script>
+<body class="min-h-screen bg-bg text-text font-sans antialiased">
+<div id="root"></div>
+</body>
+</html>
